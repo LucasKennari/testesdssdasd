@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Hideaway Cabins</title>
+    <script src="script.js"></script>
+  </head>
+  <body class="home">
+    <div class="header-overlay">
+      <div class="logo-section">
+        <div class="logo">W</div>
+        <div class="brand-name">
+          The Hideaway Cabins
+          <span>by WG Properties & Associates</span>
+        </div>
+      </div>
+      <div class="menu-icons">
+        <span class="icon">
+          <img src="https://i.imgur.com/tMNcRDh.png" alt="Camera Icon" />
+        </span>
+        <span class="icon hamburguer-icon" id="hamburguer">☰</span>
+      </div>
+    </div>
+    <!-- Navegacao -->
+    <nav class="navMenu" id="navMenu">
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Cabins</a></li>
+        <li><a href="#">Gallery</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="content-overlay">
+      <h1 class="title">Glamping Resort</h1>
+      <p class="subtitle">Catskill Mountains, NY</p>
+      <button class="view-details-button">
+        View Details <span class="arrow">→</span>
+      </button>
+    </div>
+  </body>
+</html>
+
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: white; /* Cor padrão do texto para ser visível no fundo */
+  }
+
+  .home {
+    background-image: url("https://i.imgur.com/KjonTIa.png"); /* Sua imagem de fundo */
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh; /* Garante que o fundo cubra a altura total da viewport */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; /* Empurra o cabeçalho para cima e o conteúdo para o meio/baixo */
+    position: relative;
+    padding: 20px; /* Adiciona um padding geral para o conteúdo não ficar grudado nas bordas */
+    box-sizing: border-box; /* Inclui padding na largura/altura total */
+  }
+
+  /* Overlay para o cabeçalho */
+  .header-overlay {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    max-width: 1200px; /* Limita a largura máxima do cabeçalho */
+    margin: 0 auto; /* Centraliza o cabeçalho */
+    padding: 10px 0;
+    box-sizing: border-box;
+    background-color: rgba(
+      255,
+      255,
+      255,
+      0.218
+    ); /* Fundo preto transparente para melhor visibilidade */
+    border-radius: 5px; /* Bordas arredondadas para o cabeçalho */
+  }
+
+  .logo-section {
+    padding: 5px 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px; /* Espaçamento entre o logo e o texto */
+  }
+
+  .logo {
+    background-color: white;
+    color: black;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    border-radius: 3px;
+    font-size: 1.2em;
+  }
+
+  .brand-name {
+    font-size: 1.1em;
+    font-weight: bold;
+  }
+
+  .brand-name span {
+    display: block;
+    font-size: 0.7em;
+    font-weight: normal;
+    opacity: 0.8;
+  }
+
+  .menu-icons {
+    padding: 5px 10px;
+    display: flex;
+    gap: 15px;
+    font-size: 1.5em; /* Aumenta o tamanho dos ícones */
+  }
+  .navMenu.open {
+    right: 0;
+  }
+  .navMenu ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  .navMenu li {
+    margin-bottom: 20px;
+    text-align: center;
+  }
+  .navMenu a {
+    text-decoration: none;
+    color: white;
+    font-size: 1.2em;
+    padding: 10px 20px;
+    display: block;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+  }
+  .navMenu a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 5px;
+  }
+  .icon {
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .icon img {
+    width: 24px;
+    height: 24px;
+  }
+
+  .hamburguer-icon {
+    font-size: 1.5em;
+    user-select: none; /* Evita seleção do texto ao clicar */
+  }
+  /* Overlay para o conteúdo principal */
+  .content-overlay {
+    text-align: left; /* Alinha o texto à esquerda */
+    max-width: 500px; /* Limita a largura do bloco de texto para não esticar demais */
+    margin-left: 5%; /* Adiciona um espaço da borda esquerda */
+    margin-bottom: 10%; /* Empurra para cima, afastando da borda inferior */
+  }
+
+  .title {
+    font-size: 3em;
+    font-weight: bold;
+    margin-bottom: 5px;
+  }
+
+  .subtitle {
+    font-size: 1.2em;
+    margin-top: 0;
+    margin-bottom: 30px;
+  }
+
+  .view-details-button {
+    background-color: white;
+    color: black;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 30px; /* Borda arredondada para o botão */
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex; /* Para alinhar o texto e a seta */
+    align-items: center;
+    gap: 10px; /* Espaçamento entre o texto e a seta */
+    transition: background-color 0.3s ease; /* Efeito hover */
+  }
+
+  .view-details-button:hover {
+    background-color: #eee;
+  }
+
+  .arrow {
+    font-size: 1.2em;
+  }
+
+  /* Opcional: Adicionar um leve escurecimento ao fundo para melhorar a legibilidade do texto */
+  .home::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.2); /* Um fundo preto transparente */
+    z-index: -1; /* Fica abaixo do conteúdo */
+  }
+</style>
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const hamburguer = document.getElementById("hamburguer");
+    const navMenu = document.getElementById("navMenu");
+
+    hamburguer.addEventListener("click", function () {
+      if (navMenu.style.display === "block") {
+        navMenu.style.display = "none";
+      } else {
+        navMenu.style.display = "block";
+      }
+    });
+
+    // Fecha o menu quando clicar fora dele
+    document.addEventListener("click", function (event) {
+      if (
+        !navMenu.contains(event.target) &&
+        !hamburguer.contains(event.target)
+      ) {
+        navMenu.style.display = "none";
+      }
+    });
+  });
+</script>
